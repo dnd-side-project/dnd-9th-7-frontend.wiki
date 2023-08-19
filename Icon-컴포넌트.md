@@ -27,7 +27,7 @@
 | my_playlist_gray | ![my_playlist_gray](https://github.com/dnd-side-project/dnd-9th-7-frontend/assets/61397627/246e4660-21fe-4343-9004-de713e659b46) |
 | my_playlist_white | ![my_playlist_white](https://github.com/dnd-side-project/dnd-9th-7-frontend/assets/61397627/e52c77ce-f957-49f3-a4eb-a6f3a45f6e26) |
 | note_white | ![note_white](https://github.com/dnd-side-project/dnd-9th-7-frontend/assets/61397627/72c2bfa5-fd68-42d4-b1e9-615e71a1a64e) |
-| phote_gray | ![phote_gray](https://github.com/dnd-side-project/dnd-9th-7-frontend/assets/61397627/1bab8122-7e1f-4eaa-af99-cfcc99b64747) |
+| photo_gray | ![phote_gray](https://github.com/dnd-side-project/dnd-9th-7-frontend/assets/61397627/1bab8122-7e1f-4eaa-af99-cfcc99b64747) |
 | pin_white | ![pin_white](https://github.com/dnd-side-project/dnd-9th-7-frontend/assets/61397627/004e965b-c83e-4d9f-b89d-2af084d9ae61) |
 | plus_black | ![plus_black](https://github.com/dnd-side-project/dnd-9th-7-frontend/assets/61397627/36984a04-c0be-4def-ba19-abbfa218a675) |
 | plus_white | ![plus_white](https://github.com/dnd-side-project/dnd-9th-7-frontend/assets/61397627/4af562b8-7f16-4e06-8689-2875f1e0c201) |
